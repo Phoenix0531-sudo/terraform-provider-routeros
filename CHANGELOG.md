@@ -1,3 +1,10 @@
+## [2.13.0](https://github.com/TohaUA/terraform-provider-routeros/compare/v2.12.0...v2.13.0) (2026-12-29)
+
+### Features
+
+* **routeros:** validate versioned writes and action arguments ([#122](https://github.com/TohaUA/terraform-provider-routeros/issues/122)) ([5233cb5](https://github.com/TohaUA/terraform-provider-routeros/commit/5233cb5d4d0fd48e0dcb6e46cbf082856d9461ed))
+* **schema:** pin the RouterOS 7.26 inventory and generate its catalog ([#121](https://github.com/TohaUA/terraform-provider-routeros/issues/121)) ([7631a13](https://github.com/TohaUA/terraform-provider-routeros/commit/7631a134b1f43f0c15ea8468f703e763f34bb2e2))
+
 ## [2.12.0](https://github.com/TohaUA/terraform-provider-routeros/compare/v2.11.2...v2.12.0) (2026-12-29)
 
 ### Features
