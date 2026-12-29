@@ -1,3 +1,9 @@
+## [2.15.0](https://github.com/TohaUA/terraform-provider-routeros/compare/v2.14.0...v2.15.0) (2026-12-29)
+
+### Features
+
+* **routeros:** add tls_version to routeros_tool_email ([#126](https://github.com/TohaUA/terraform-provider-routeros/issues/126)) ([d4820fc](https://github.com/TohaUA/terraform-provider-routeros/commit/d4820fc2d7c5f454837126d8e64f55ff6b7d731d))
+
 ## [2.14.0](https://github.com/TohaUA/terraform-provider-routeros/compare/v2.13.0...v2.14.0) (2026-12-29)
 
 ### Features
