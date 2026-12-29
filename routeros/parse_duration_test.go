@@ -15,6 +15,10 @@ func TestParseDuration(t *testing.T) {
 		want    time.Duration
 		wantErr bool
 	}{
+		{name: "1us", args: args{"1us"}, want: time.Microsecond, wantErr: false},
+		{name: "1000us", args: args{"1000us"}, want: time.Millisecond, wantErr: false},
+		{name: "0", args: args{"0"}, want: 0, wantErr: false},
+		{name: "0 1d", args: args{"0 1d"}, want: time.Duration(24 * time.Hour), wantErr: false},
 		{name: "300ms", args: args{"300ms"}, want: time.Duration(300 * time.Millisecond), wantErr: false},
 		{name: "300", args: args{"300"}, want: time.Duration(300 * time.Second), wantErr: false},
 		{name: "300s", args: args{"300s"}, want: time.Duration(300 * time.Second), wantErr: false},

@@ -9,7 +9,7 @@ import (
 
 // https://github.com/xhit/go-str2duration
 var unitMap = map[string]int64{
-	"us": int64(time.Nanosecond),
+	"us": int64(time.Microsecond),
 	"ms": int64(time.Millisecond),
 	"s":  int64(time.Second),
 	"m":  int64(time.Minute),
@@ -33,9 +33,9 @@ func ParseDuration(s string, baseUnits time.Duration) (time.Duration, error) {
 		s = ss[0]
 	}
 
-	// Special case: if all that is left is "0", this is zero.
+	// A zero component adds nothing to the accumulated duration.
 	if s == "0" {
-		return 0, nil
+		return time.Duration(d), nil
 	}
 	if s == "" {
 		return 0, fmt.Errorf(`time: invalid duration "%v"`, orig)
