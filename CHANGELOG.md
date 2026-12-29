@@ -1,3 +1,9 @@
+## [2.11.2](https://github.com/TohaUA/terraform-provider-routeros/compare/v2.11.1...v2.11.2) (2026-12-29)
+
+### Bug Fixes
+
+* **firewall:** validate rule ordering before property updates ([#116](https://github.com/TohaUA/terraform-provider-routeros/issues/116)) ([7102bf9](https://github.com/TohaUA/terraform-provider-routeros/commit/7102bf941664ab651f37a423ba75f024bab1e205))
+
 ## [2.11.1](https://github.com/TohaUA/terraform-provider-routeros/compare/v2.11.0...v2.11.1) (2026-12-29)
 
 ### Bug Fixes
