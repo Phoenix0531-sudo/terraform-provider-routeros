@@ -1,3 +1,9 @@
+## [2.12.0](https://github.com/TohaUA/terraform-provider-routeros/compare/v2.11.2...v2.12.0) (2026-12-29)
+
+### Features
+
+* **client:** retain exact RouterOS build alongside numeric version ([#120](https://github.com/TohaUA/terraform-provider-routeros/issues/120)) ([39411b3](https://github.com/TohaUA/terraform-provider-routeros/commit/39411b38409874eb1081acbb961c0debdf4f6701))
+
 ## [2.11.2](https://github.com/TohaUA/terraform-provider-routeros/compare/v2.11.1...v2.11.2) (2026-12-29)
 
 ### Bug Fixes
